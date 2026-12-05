@@ -1,4 +1,3 @@
 # Vustudios Store
-Website tĩnh. Mở index.html để chạy.
 
-Thêm link mua: điền cột buy_url trong vustudios_products.csv, hoặc sửa trường "url" của sản phẩm trong index.html.
+Files: index.html (trang chính), favicon.svg, logo.svg, images/ (ảnh sản phẩm: images/<slug>.jpg), vustudios_products.csv.
